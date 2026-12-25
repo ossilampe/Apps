@@ -2,5 +2,5 @@
 
 | App | Wofür | Stand |
 |---|---|---|
-| [Copilot for PartDB](Copilot-for-PartDB) | Elektronische Bauteile in der eigenen Part-DB suchen, scannen und den Bestand ändern | Version 1.5.1, im Test |
+| [Copilot for PartDB](Copilot-for-PartDB) | Elektronische Bauteile in der eigenen Part-DB suchen, scannen und den Bestand ändern | Version 1.5.2, im Test |
 | [Copilot for Victron](Copilot-for-Victron) | Victron-Anlage auf dem Handy und in Android Auto: Solar, Akku, Netz und Verbrauch | Version 1.05.0, Tester gesucht |
