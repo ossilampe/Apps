@@ -1,0 +1,34 @@
+APP-NAME (max. 30)
+Copilot for PartDB
+
+KURZBESCHREIBUNG (max. 80)
+Bauteile in deiner eigenen Part-DB suchen, scannen und den Bestand ändern.
+
+VOLLSTÄNDIGE BESCHREIBUNG (max. 4000)
+Finde deine elektronischen Bauteile direkt am Handy. Die App verbindet sich mit deiner eigenen Part-DB und zeigt alles so, dass es sich mit dem Daumen bedienen lässt.
+
+SUCHEN UND STÖBERN
+• Suche nach Name, Nummer, Beschreibung und Schlagwort
+• Kategorien, Lagerorte, Hersteller und Bauformen durchsehen
+• Übersicht der Bauteile, die zur Neige gehen
+
+SCANNEN
+• QR-Codes und Barcodes deiner Part-DB-Etiketten für Bauteile, Bestände und Lagerorte
+• Viele Etiketten von Händlern, wenn die Herstellernummer in Part-DB steht
+
+ALLES AUF EINEN BLICK
+• Bild, Bestand, Lagerort, technische Werte und Notizen
+• Datenblätter direkt öffnen oder im Internet suchen
+
+BESTAND ÄNDERN
+• Entnehmen und Einlagern mit wenigen Fingertipps
+• Jede Änderung steht im Verlauf von Part-DB
+
+DEINE DATEN
+• Keine Werbung, keine Auswertung, kein eigener Server
+• Der Token wird verschlüsselt auf deinem Handy gespeichert
+
+VORAUSSETZUNGEN
+Du brauchst eine eigene Part-DB mit API und einen API-Token. Die Hilfe in der App erklärt die Einrichtung. Mit der Demo kannst du alles vorher ausprobieren. Neue Bauteile legst du weiterhin in Part-DB selbst an.
+
+Dies ist eine inoffizielle App. Sie stammt nicht vom Part-DB-Projekt und steht in keiner Verbindung dazu.

@@ -1,0 +1,34 @@
+APP-NAME (max. 30)
+Copilot for PartDB
+
+KURZBESCHREIBUNG (max. 80)
+Cherche et scanne les composants de ta Part-DB et modifie le stock.
+
+VOLLSTÄNDIGE BESCHREIBUNG (max. 4000)
+Retrouve tes composants électroniques directement sur ton téléphone. L'app se connecte à ta propre Part-DB et affiche tout de façon simple à utiliser d'une main.
+
+CHERCHER ET PARCOURIR
+• Recherche par nom, numéro, description et mot-clé
+• Catégories, emplacements, fabricants et boîtiers
+• Aperçu des composants bientôt épuisés
+
+SCANNER
+• Codes QR et codes-barres de tes étiquettes Part-DB pour composants, lots et emplacements
+• De nombreuses étiquettes de distributeurs, si la référence fabricant figure dans Part-DB
+
+TOUT EN UN COUP D'ŒIL
+• Image, stock, emplacement, valeurs techniques et notes
+• Ouverture directe des fiches techniques ou recherche sur le web
+
+MODIFIER LE STOCK
+• Prélever et ajouter en quelques gestes
+• Chaque modification apparaît dans l'historique de Part-DB
+
+TES DONNÉES
+• Pas de publicité, pas de suivi, pas de serveur propre
+• Le jeton est stocké chiffré sur ton téléphone
+
+PRÉREQUIS
+Il te faut ta propre Part-DB avec API et un jeton API. L'aide de l'app explique la configuration. La démo permet de tout essayer avant. Les nouveaux composants se créent toujours dans Part-DB.
+
+Ceci est une application non officielle. Elle ne provient pas du projet Part-DB et n'y est pas affiliée.
