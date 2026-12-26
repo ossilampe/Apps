@@ -15,6 +15,33 @@ fun List<Ref>.above(ref: Ref): List<Ref> {
     return generateSequence(byId[(byId[ref.id] ?: ref).parentId]) { byId[it.parentId] }.takeWhile { seen.add(it.id) }.toList().asReversed()
 }
 
+/** Zeile einer Baumliste; [depth] ist die Ebene ab 0. */
+data class Node(val ref: Ref, val depth: Int, val hasChildren: Boolean)
+
+/** Fach 2 steht vor Fach 10. */
+private val naturalOrder = compareBy<Ref> { r -> r.name.lowercase().replace(Regex("\\d+")) { it.value.trimStart('0').padStart(12, '0') } }
+
+/** Alle Gruppen als Baum, Untergruppen direkt unter ihrer Gruppe. Was unter [closed] liegt, fehlt. */
+fun List<Ref>.tree(closed: Set<Int> = emptySet()): List<Node> {
+    val ids = mapTo(HashSet()) { it.id }
+    val children = sortedWith(naturalOrder).groupBy { r -> r.parentId?.takeIf { it in ids } }
+    val rows = mutableListOf<Node>()
+    fun add(parent: Int?, depth: Int) {
+        children[parent]?.forEach { r ->
+            rows += Node(r, depth, r.id in children)
+            if (r.id !in closed) add(r.id, depth + 1)
+        }
+    }
+    add(null, 0)
+    return rows
+}
+
+/** Gruppen, deren Pfad alle Wörter enthält. */
+fun List<Ref>.matching(text: String): List<Ref> {
+    val words = text.trim().split(Regex("\\s+"))
+    return tree().map { it.ref }.filter { r -> words.all { r.path.contains(it, true) } }
+}
+
 data class Lot(
     val id: Int, val description: String, val location: Ref?, val amount: Double,
     val unknown: Boolean, val reserved: Double, val needsRefill: Boolean, val expires: String,

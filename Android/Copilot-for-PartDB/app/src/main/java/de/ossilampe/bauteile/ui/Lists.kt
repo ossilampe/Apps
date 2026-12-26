@@ -3,6 +3,7 @@ package de.ossilampe.bauteile.ui
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,6 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
@@ -21,10 +23,14 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -36,9 +42,12 @@ import de.ossilampe.bauteile.Load
 import de.ossilampe.bauteile.R
 import de.ossilampe.bauteile.Screen
 import de.ossilampe.bauteile.data.Kind
+import de.ossilampe.bauteile.data.Node
 import de.ossilampe.bauteile.data.Part
 import de.ossilampe.bauteile.data.Ref
 import de.ossilampe.bauteile.data.above
+import de.ossilampe.bauteile.data.matching
+import de.ossilampe.bauteile.data.tree
 
 private val ListPadding = PaddingValues(16.dp, 4.dp, 16.dp, 16.dp)
 private val Gap = Arrangement.spacedBy(8.dp)
@@ -88,25 +97,72 @@ fun LowScreen(model: AppModel) = Column(Modifier.fillMaxSize()) {
 }
 
 @Composable
-private fun GroupRow(ref: Ref, kind: Kind, model: AppModel) = CardRow({ model.open(Screen.Group(kind, ref)) }) {
-    Ic(if (kind == Kind.LOCATION) R.drawable.ic_box else R.drawable.ic_folder, null, tint = MaterialTheme.colorScheme.primary)
-    Text(ref.name, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+private fun GroupIcon(kind: Kind) = Ic(if (kind == Kind.LOCATION) R.drawable.ic_box else R.drawable.ic_folder, null, tint = MaterialTheme.colorScheme.primary)
+
+@Composable
+private fun GroupRow(ref: Ref, kind: Kind, model: AppModel, path: Boolean = false) = CardRow({ model.open(Screen.Group(kind, ref)) }) {
+    GroupIcon(kind)
+    Column(Modifier.weight(1f)) {
+        Text(ref.name, style = MaterialTheme.typography.titleMedium)
+        if (path && ref.path != ref.name) Text(ref.path, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
     Ic(R.drawable.ic_chevron, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
 }
+
+/** Zeile im Baum: Der Pfeil links klappt die Untergruppen auf und zu, der Rest öffnet die Gruppe. */
+@Composable
+private fun TreeRow(node: Node, open: Boolean, kind: Kind, model: AppModel, onToggle: () -> Unit) =
+    CardRow({ model.open(Screen.Group(kind, node.ref)) }, Modifier.padding(start = (node.depth.coerceAtMost(6) * 20).dp)) {
+        if (node.hasChildren) IconButton(onToggle, Modifier.size(40.dp)) {
+            Ic(R.drawable.ic_chevron, stringResource(if (open) R.string.collapse else R.string.expand), Modifier.rotate(if (open) 90f else 0f), MaterialTheme.colorScheme.primary)
+        } else Box(Modifier.size(40.dp), Alignment.Center) { GroupIcon(kind) }
+        Text(node.ref.name, Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+        Ic(R.drawable.ic_chevron, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
 
 @Composable
 fun BrowseScreen(model: AppModel) = Column(Modifier.fillMaxSize()) {
     val kind = model.kind
+    val focus = LocalFocusManager.current
     LaunchedEffect(kind) { if (model.groups[kind] !is Load.Ok) model.loadGroups(kind) }
     Header(stringResource(R.string.browse))
     Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), Gap) {
-        Kind.entries.forEach { k -> FilterChip(k == kind, { model.kind = k }, { Text(stringResource(k.label)) }) }
+        Kind.entries.forEach { k -> FilterChip(k == kind, { model.kind = k; model.filter = "" }, { Text(stringResource(k.label)) }) }
     }
     Loaded(model.groups[kind], { model.loadGroups(kind) }) { all ->
-        val ids = all.map { it.id }.toSet()
-        val top = all.filter { it.parentId == null || it.parentId !in ids }
-        if (top.isEmpty()) Hint(stringResource(R.string.empty_group), R.drawable.ic_folder)
-        else LazyColumn(contentPadding = ListPadding, verticalArrangement = Gap) { items(top, { it.id }) { GroupRow(it, kind, model) } }
+        if (all.isEmpty()) return@Loaded Hint(stringResource(R.string.empty_group), R.drawable.ic_folder)
+        OutlinedTextField(model.filter, { model.filter = it }, Modifier.fillMaxWidth().padding(16.dp, 4.dp), singleLine = true, shape = CardShape,
+            placeholder = { Text(stringResource(R.string.filter)) }, leadingIcon = { Ic(R.drawable.ic_search, null) },
+            trailingIcon = { if (model.filter.isNotEmpty()) IconButton({ model.filter = "" }) { Ic(R.drawable.ic_close, stringResource(R.string.clear_search)) } },
+            keyboardOptions = KeyboardOptions(autoCorrectEnabled = false, imeAction = ImeAction.Search), keyboardActions = KeyboardActions { focus.clearFocus() })
+        if (model.filter.isNotBlank()) {
+            val hits = remember(all, model.filter) { all.matching(model.filter) }
+            if (hits.isEmpty()) Hint(stringResource(R.string.nothing_found, model.filter.trim()), R.drawable.ic_search)
+            else LazyColumn(contentPadding = ListPadding, verticalArrangement = Gap) {
+                item { Note(stringResource(R.string.hits, hits.size)) }
+                items(hits, { it.id }) { GroupRow(it, kind, model, path = true) }
+            }
+        } else {
+            val closed = model.closed[kind].orEmpty()
+            val rows = remember(all, closed) { all.tree(closed) }
+            val parents = remember(all) { all.mapNotNull { it.parentId }.toSet() }
+            key(kind) {
+                LazyColumn(contentPadding = ListPadding, verticalArrangement = Gap) {
+                    item {
+                        Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween, Alignment.CenterVertically) {
+                            Note("${stringResource(kind.label)} · ${all.size}")
+                            if (parents.isNotEmpty()) TextButton({ model.closed[kind] = if (closed.isEmpty()) parents else emptySet() }) {
+                                Text(stringResource(if (closed.isEmpty()) R.string.collapse_all else R.string.expand_all))
+                            }
+                        }
+                    }
+                    items(rows, { it.ref.id }) { n ->
+                        val id = n.ref.id
+                        TreeRow(n, id !in closed, kind, model) { model.closed[kind] = if (id in closed) closed - id else closed + id }
+                    }
+                }
+            }
+        }
     }
 }
 

@@ -8,7 +8,7 @@ Vorschläge nach dem, was die App tatsächlich tut. Google fragt teils mit ander
 - Kontakt-E-Mail: copilotforvictron@gmail.com (vom Copilot übernommen, gern durch eine neutrale ersetzen)
 - Texte: `texte/`, Grafiken: `grafik/`, Bilder: `bildschirmfotos/`
 - Datenschutzerklärung: `datenschutz.html` muss vorher öffentlich im Netz stehen, zum Beispiel über GitHub Pages wie beim Copilot. Danach hier die Adresse eintragen.
-- Hochladen: `Copilot-for-PartDB-1.5.2.aab`
+- Hochladen: `Copilot-for-PartDB-1.5.3.aab`
 
 ## App-Inhalte
 - Werbung: Nein

@@ -62,6 +62,9 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     val members = mutableStateMapOf<Pair<Kind, Int>, Load<PartPage>>()
     var low by mutableStateOf<Load<List<Part>>?>(null); private set
     var kind by mutableStateOf(Kind.LOCATION)
+    /** Zugeklappte Gruppen und Filtertext beim Stöbern, bleiben beim Zurückgehen erhalten. */
+    val closed = mutableStateMapOf<Kind, Set<Int>>()
+    var filter by mutableStateOf("")
 
     var query by mutableStateOf(""); private set
     var result by mutableStateOf<Load<SearchResult>?>(null); private set
@@ -112,7 +115,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     private fun reset() {
         viewModelScope.coroutineContext[Job]?.children?.forEach { it.cancel() }
         low = null; result = null; query = ""; scan = null; lastCode = null
-        parts.clear(); groups.clear(); members.clear()
+        parts.clear(); groups.clear(); members.clear(); closed.clear(); filter = ""
     }
 
     fun signOut() {

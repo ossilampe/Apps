@@ -23,6 +23,11 @@
     <string name="locations">Locations</string>
     <string name="manufacturers">Manufacturers</string>
     <string name="footprints">Footprints</string>
+    <string name="filter">Filter list</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+    <string name="expand_all">Expand all</string>
+    <string name="collapse_all">Collapse all</string>
     <string name="empty_group">Nothing has been created here yet.</string>
     <string name="no_parts">No parts</string>
     <string name="parts">Parts</string>

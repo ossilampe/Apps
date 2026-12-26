@@ -23,6 +23,11 @@
     <string name="locations">Locaties</string>
     <string name="manufacturers">Fabrikanten</string>
     <string name="footprints">Behuizingen</string>
+    <string name="filter">Lijst filteren</string>
+    <string name="expand">Uitklappen</string>
+    <string name="collapse">Inklappen</string>
+    <string name="expand_all">Alles uitklappen</string>
+    <string name="collapse_all">Alles inklappen</string>
     <string name="empty_group">Hier is nog niets aangemaakt.</string>
     <string name="no_parts">Geen onderdelen</string>
     <string name="parts">Onderdelen</string>

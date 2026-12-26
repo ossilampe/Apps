@@ -12,6 +12,8 @@ import de.ossilampe.bauteile.data.parseAmount
 import de.ossilampe.bauteile.data.parseCode
 import de.ossilampe.bauteile.data.parsePart
 import de.ossilampe.bauteile.data.pretty
+import de.ossilampe.bauteile.data.matching
+import de.ossilampe.bauteile.data.tree
 import java.util.Locale
 import kotlinx.coroutines.runBlocking
 import okhttp3.HttpUrl.Companion.toHttpUrl
@@ -219,5 +221,17 @@ class PartDbTest {
         assertTrue(all.above(all[1]).isEmpty())
         assertEquals(listOf(9), all.above(all[3]).map { it.id }) // Kreis endet
         assertTrue(emptyList<Ref>().above(all[0]).isEmpty())
+    }
+
+    @Test fun `Beim Stöbern erscheinen alle Ebenen`() {
+        val all = listOf(Ref(1, "Regal"), Ref(2, "Fach 10", "Regal → Fach 10", 1), Ref(3, "Fach 2", "Regal → Fach 2", 1), Ref(4, "Dose", "Regal → Fach 2 → Dose", 3), Ref(5, "Kiste", parentId = 99))
+        val rows = all.tree()
+        assertEquals(listOf(5, 1, 3, 4, 2), rows.map { it.ref.id }) // auch Kiste, deren Eltern fehlen
+        assertEquals(listOf(0, 0, 1, 2, 1), rows.map { it.depth })
+        assertEquals(listOf(1, 3), rows.filter { it.hasChildren }.map { it.ref.id })
+        assertEquals(listOf(5, 1, 3, 2), all.tree(setOf(3)).map { it.ref.id })
+        assertEquals(listOf(4), all.matching("regal dose").map { it.id })
+        val many = (1..909).map { Ref(it, "Fach $it", parentId = if (it > 6) (it - 7) / 10 + 1 else null) }
+        assertEquals((1..909).toSet(), many.tree().map { it.ref.id }.toSet())
     }
 }

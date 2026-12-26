@@ -23,6 +23,11 @@
     <string name="locations">Emplacements</string>
     <string name="manufacturers">Fabricants</string>
     <string name="footprints">Boîtiers</string>
+    <string name="filter">Filtrer la liste</string>
+    <string name="expand">Déplier</string>
+    <string name="collapse">Replier</string>
+    <string name="expand_all">Tout déplier</string>
+    <string name="collapse_all">Tout replier</string>
     <string name="empty_group">Rien n\'a encore été créé ici.</string>
     <string name="no_parts">Aucun composant</string>
     <string name="parts">Composants</string>

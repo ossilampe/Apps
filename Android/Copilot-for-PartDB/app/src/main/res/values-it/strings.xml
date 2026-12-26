@@ -23,6 +23,11 @@
     <string name="locations">Posizioni</string>
     <string name="manufacturers">Produttori</string>
     <string name="footprints">Contenitori</string>
+    <string name="filter">Filtra elenco</string>
+    <string name="expand">Espandi</string>
+    <string name="collapse">Comprimi</string>
+    <string name="expand_all">Espandi tutto</string>
+    <string name="collapse_all">Comprimi tutto</string>
     <string name="empty_group">Qui non è stato ancora creato nulla.</string>
     <string name="no_parts">Nessun componente</string>
     <string name="parts">Componenti</string>

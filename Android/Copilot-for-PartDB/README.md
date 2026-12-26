@@ -16,7 +16,7 @@ Alle Bilder zeigen erfundene Demo-Bauteile.
 
 - **Suchen** nach Name, Nummer, Beschreibung und Schlagwort
 - **Scannen** von Part-DB-Etiketten (QR-Code und Barcode) und vielen Händleretiketten
-- **Stöbern** in Kategorien, Lagerorten, Herstellern und Bauformen, mit antippbarem Pfad
+- **Stöbern** in Kategorien, Lagerorten, Herstellern und Bauformen: alle Ebenen in einer Liste, mit Filter und antippbarem Pfad
 - **Bestand ändern:** entnehmen und einlagern, jede Änderung steht im Verlauf von Part-DB
 - **Datenblätter** öffnen oder im Internet suchen
 - **Übersicht** der Bauteile, die zur Neige gehen
@@ -25,6 +25,10 @@ Alle Bilder zeigen erfundene Demo-Bauteile.
 - **Design:** hell, dunkel oder wie das Gerät
 
 Neue Bauteile werden bisher in Part-DB selbst angelegt.
+
+## Herunterladen
+
+Die neueste Version ist [1.5.3](versionen/Copilot-for-PartDB-1.5.3.apk). Alle Versionen stehen unter [Versionen](versionen).
 
 ## Voraussetzungen
 

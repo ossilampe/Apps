@@ -23,6 +23,11 @@
     <string name="locations">Lagerplatser</string>
     <string name="manufacturers">Tillverkare</string>
     <string name="footprints">Kapslar</string>
+    <string name="filter">Filtrera listan</string>
+    <string name="expand">Expandera</string>
+    <string name="collapse">Komprimera</string>
+    <string name="expand_all">Expandera alla</string>
+    <string name="collapse_all">Komprimera alla</string>
     <string name="empty_group">Här finns inget ännu.</string>
     <string name="no_parts">Inga komponenter</string>
     <string name="parts">Komponenter</string>

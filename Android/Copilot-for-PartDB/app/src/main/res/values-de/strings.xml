@@ -23,6 +23,11 @@
     <string name="locations">Lagerorte</string>
     <string name="manufacturers">Hersteller</string>
     <string name="footprints">Bauformen</string>
+    <string name="filter">Liste filtern</string>
+    <string name="expand">Aufklappen</string>
+    <string name="collapse">Zuklappen</string>
+    <string name="expand_all">Alle aufklappen</string>
+    <string name="collapse_all">Alle zuklappen</string>
     <string name="empty_group">Hier ist noch nichts angelegt.</string>
     <string name="no_parts">Keine Bauteile</string>
     <string name="parts">Bauteile</string>
