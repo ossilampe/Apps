@@ -28,7 +28,7 @@ Neue Bauteile werden bisher in Part-DB selbst angelegt.
 
 ## Herunterladen
 
-Die neueste Version ist [1.5.3](versionen/Copilot-for-PartDB-1.5.3.apk). Alle Versionen stehen unter [Versionen](versionen).
+Die neueste Version ist [1.5.4](versionen/Copilot-for-PartDB-1.5.4.apk). Alle Versionen stehen unter [Versionen](versionen).
 
 ## Voraussetzungen
 

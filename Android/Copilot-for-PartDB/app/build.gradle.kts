@@ -17,9 +17,9 @@ android {
         applicationId = "de.ossilampe.bauteile"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.5.3"
-        buildConfigField("String", "CONTACT_EMAIL", "\"copilotforvictron@gmail.com\"")
+        versionCode = 7
+        versionName = "1.5.4"
+        buildConfigField("String", "CONTACT_EMAIL", "\"copilot.ossilampe@gmail.com\"")
         // Bezahl-Link für „Entwickler unterstützen“; ändert er sich, muss auch drawable/qr_paypal.xml neu erzeugt werden.
         // Google Play erlaubt das nur ohne Gegenleistung: keine Funktionen, Abzeichen o. Ä. dafür freischalten.
         buildConfigField("String", "THANKS_LINK", "\"https://www.paypal.com/qrcodes/p2pqrc/UPCRG7TTXPNKC\"")

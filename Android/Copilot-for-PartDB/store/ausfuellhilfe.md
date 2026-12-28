@@ -5,10 +5,10 @@ Vorschläge nach dem, was die App tatsächlich tut. Google fragt teils mit ander
 ## Store-Eintrag
 - App-ID: de.ossilampe.bauteile (nach dem ersten Hochladen nicht mehr änderbar)
 - Kategorie: Tools
-- Kontakt-E-Mail: copilotforvictron@gmail.com (vom Copilot übernommen, gern durch eine neutrale ersetzen)
+- Kontakt-E-Mail: copilot.ossilampe@gmail.com (für alle Apps)
 - Texte: `texte/`, Grafiken: `grafik/`, Bilder: `bildschirmfotos/`
-- Datenschutzerklärung: `datenschutz.html` muss vorher öffentlich im Netz stehen, zum Beispiel über GitHub Pages wie beim Copilot. Danach hier die Adresse eintragen.
-- Hochladen: `Copilot-for-PartDB-1.5.3.aab`
+- Datenschutzerklärung: https://ossilampe.github.io/copilot-for-partdb/datenschutz.html (Quelle: `datenschutz.html`, beide gleich halten)
+- Hochladen: `Copilot-for-PartDB-1.5.4.aab`
 
 ## App-Inhalte
 - Werbung: Nein
