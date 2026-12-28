@@ -10,6 +10,7 @@ Entwickelt von [ossilampe](https://github.com/ossilampe).
 |---|---|---|---|
 | <a href="Android/Copilot-for-PartDB"><img src="Android/Copilot-for-PartDB/store/grafik/symbol-512.png" width="56" alt="Copilot for PartDB"></a> | [Copilot for PartDB](Android/Copilot-for-PartDB) | Elektronische Bauteile in der eigenen Part-DB suchen, scannen und den Bestand ändern | Version 1.5.4, im Test |
 | <a href="Android/Copilot-for-Victron"><img src="Android/Copilot-for-Victron/symbol-512.png" width="56" alt="Copilot for Victron"></a> | [Copilot for Victron](Android/Copilot-for-Victron) | Victron-Anlage auf dem Handy und in Android Auto: Solar, Akku, Netz und Verbrauch | Version 1.05.0, Tester gesucht |
+| <a href="Android/Copilot-for-Kieser"><img src="Android/Copilot-for-Kieser/symbol-512.png" width="56" alt="Copilot for Kieser"></a> | [Copilot for Kieser](Android/Copilot-for-Kieser) | Kieser-Training mit Handy und Samsung-Uhr: Zeit, Ansagen, Puls und Verlauf | Version 1.6.9, bald Tester gesucht |
 | <a href="Android/STL-Copilot-App"><img src="Android/STL-Copilot-App/symbol.svg" width="56" alt="STL-Copilot App"></a> | [STL-Copilot App](Android/STL-Copilot-App) | 3D-Druck-Sammlung vom eigenen Server auf dem Handy, gehört zu [STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) | In Planung |
 
 ## Apple
