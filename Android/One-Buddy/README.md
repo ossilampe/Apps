@@ -4,7 +4,7 @@
 
 # One-Buddy für Android
 
-Die App zu **[One-Buddy](https://github.com/ossilampe/Docker/tree/main/One-Copilot)**: Links, Listen, Aufgaben, Termine, Notizen und Kalender von deinem eigenen Server auf dem Handy. **Alles bleibt auch ohne Verbindung lesbar**, und im Laden hakst du den Einkauf offline ab. Kostenlos und ohne Werbung.
+Die App zu **[One-Buddy](https://github.com/ossilampe/Docker/tree/main/One-Buddy)**: Links, Listen, Aufgaben, Termine, Notizen und Kalender von deinem eigenen Server auf dem Handy. **Alles bleibt auch ohne Verbindung lesbar**, und im Laden hakst du den Einkauf offline ab. Kostenlos und ohne Werbung.
 
 Version 0.4.4 · Entwickelt von [ossilampe](https://github.com/ossilampe) · Freie Software unter der [AGPL-3.0](#lizenz)
 
@@ -13,7 +13,7 @@ Version 0.4.4 · Entwickelt von [ossilampe](https://github.com/ossilampe) · Fre
 **[APK herunterladen](versionen/One-Buddy-0.4.4.apk)** · [alle Versionen](versionen)
 
 > [!IMPORTANT]
-> Die App braucht einen eigenen Server mit **[One-Buddy für Docker](https://github.com/ossilampe/Docker/tree/main/One-Copilot)**. Richte den zuerst ein.
+> Die App braucht einen eigenen Server mit **[One-Buddy für Docker](https://github.com/ossilampe/Docker/tree/main/One-Buddy)**. Richte den zuerst ein.
 
 | Übersicht | Einkaufsliste | Ohne Verbindung | Kalender |
 |:---:|:---:|:---:|:---:|
@@ -122,7 +122,7 @@ Umbenennen, Anheften und Archiv stehen oben rechts unter den drei Punkten.
 |---|---|
 | Server nicht gefunden | Handy ins Heimnetz oder VPN, Adresse mit Port eintragen, im Handy-Browser dieselbe Adresse probieren |
 | Die App verlangt `https://` | die Adresse liegt nicht im Heimnetz, dann ist Verschlüsselung Pflicht |
-| Die App meldet eine zu alte Version | [One-Buddy auf dem Server aktualisieren](https://github.com/ossilampe/Docker/tree/main/One-Copilot#aktualisieren-und-sichern) |
+| Die App meldet eine zu alte Version | [One-Buddy auf dem Server aktualisieren](https://github.com/ossilampe/Docker/tree/main/One-Buddy#aktualisieren-und-sichern) |
 | „App nicht installiert“ | eine Fassung mit anderer Signatur ist schon da, zum Beispiel selbst gebaut. Erst deinstallieren, die Daten liegen auf dem Server |
 
 Fehler gefunden oder eine Idee? Schreib ein [Issue](https://github.com/ossilampe/Apps/issues) oder an [copilot.ossilampe@gmail.com](mailto:copilot.ossilampe@gmail.com?subject=One-Buddy).
@@ -137,7 +137,7 @@ Kotlin mit Jetpack Compose. Den Ordner mit Android Studio öffnen oder:
 
 - Der Schlüssel zum Signieren liegt außerhalb des Projekts. Ohne ihn bleibt die Release-APK unsigniert.
 - Die Texte stehen fertig in `app/src/main/res`. `werkzeuge/texte.py` erzeugt sie aus den Texten des Containers und braucht dafür weitere Projektordner.
-- Zum Ausprobieren im Emulator startet `tests/demo.py` aus dem [Docker-Projekt](https://github.com/ossilampe/Docker/tree/main/One-Copilot#für-entwickler) einen Server mit Beispieldaten. Die Adresse im Emulator ist dann `10.0.2.2:8098`.
+- Zum Ausprobieren im Emulator startet `tests/demo.py` aus dem [Docker-Projekt](https://github.com/ossilampe/Docker/tree/main/One-Buddy#für-entwickler) einen Server mit Beispieldaten. Die Adresse im Emulator ist dann `10.0.2.2:8098`.
 
 ## Lizenz
 
