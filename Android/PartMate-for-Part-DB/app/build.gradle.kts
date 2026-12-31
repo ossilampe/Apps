@@ -34,6 +34,11 @@ android {
         }
         buildTypes.getByName("release") { signingConfig = signingConfigs.getByName("upload") }
     }
+    // Ungenutzten Code weglassen; so bleibt die Store-Datei klein
+    buildTypes.getByName("release") {
+        isMinifyEnabled = true
+        proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+    }
     // Vorbelegung nur in der eigenen Testversion, siehe partdb.server in local.properties
     buildTypes.getByName("debug") { buildConfigField("String", "DEFAULT_SERVER", "\"${local.getProperty("partdb.server", "")}\"") }
     // Die Sprache ist in der App wählbar, daher müssen immer alle Sprachen mitinstalliert werden
