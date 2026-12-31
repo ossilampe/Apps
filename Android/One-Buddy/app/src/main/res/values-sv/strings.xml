@@ -11,7 +11,7 @@
     <string name="all_repeats">Ändringar gäller alla upprepningar.</string>
     <string name="also_dates">Visa även under Möten</string>
     <string name="and_more">och %1$s till</string>
-    <string name="app_name">One Copilot</string>
+    <string name="app_name">One-Buddy</string>
     <string name="archive">Arkiv</string>
     <string name="archive_empty">Arkivet är tomt.</string>
     <string name="archive_text">Borttaget ligger först här. Servern tar bort det för gott efter den tid som är inställd där.</string>
@@ -91,7 +91,7 @@
     <string name="err_login">Din inloggning har gått ut eller spärrats. Logga in igen.</string>
     <string name="err_net">Servern kan inte nås. Kontrollera adress, wifi eller VPN.</string>
     <string name="err_new_password">Logga först in i webbläsaren och välj ett eget lösenord där.</string>
-    <string name="err_no_server">Ingen One Copilot svarar på den här adressen.</string>
+    <string name="err_no_server">Ingen One-Buddy svarar på den här adressen.</string>
     <string name="err_not_archived">Posten ligger inte längre i arkivet.</string>
     <string name="err_note">Posten finns inte längre.</string>
     <string name="err_old">Servern är för gammal. Appen behöver version 1.6.0 eller nyare där: i webbläsaren under Meny → Update.</string>

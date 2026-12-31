@@ -46,7 +46,7 @@ which_list=Welche Liste möchtest du anlegen?|normal_list=Normale Liste|normal_l
 """.strip().replace("\n", "|")
 
 OWN = {
-"app_name": ["One Copilot"] * 6,
+"app_name": ["One-Buddy"] * 6,
 "ok": ["OK"] * 6,
 "x_of_y": ["{0} von {1}", "{0} of {1}", "{0} sur {1}", "{0} di {1}", "{0} van {1}", "{0} av {1}"],
 "tick_offline": ["Antippen geht auch ohne Verbindung. Die App überträgt es, sobald der Server wieder da ist.", "You can tap items without a connection. The app transfers it once the server is back.", "Tu peux toucher les articles sans connexion. L’app transmet tout dès que le serveur est de retour.", "Puoi toccare gli articoli anche senza connessione. L’app trasmette tutto appena il server è di nuovo raggiungibile.", "Aantikken kan ook zonder verbinding. De app stuurt het door zodra de server er weer is.", "Du kan trycka på varor även utan anslutning. Appen överför det när servern är tillbaka."],
@@ -94,7 +94,7 @@ OWN = {
 "settings_about": ["Design, Sprache und Verbindung", "Design, language and connection", "Apparence, langue et connexion", "Aspetto, lingua e connessione", "Weergave, taal en verbinding", "Utseende, språk och anslutning"],
 "connection": ["Verbindung", "Connection", "Connexion", "Connessione", "Verbinding", "Anslutning"],
 "err_net": ["Der Server ist nicht erreichbar. Prüfe Adresse, WLAN oder VPN.", "The server cannot be reached. Check the address, Wi-Fi or VPN.", "Le serveur est inaccessible. Vérifie l’adresse, le Wi-Fi ou le VPN.", "Il server non è raggiungibile. Controlla indirizzo, Wi-Fi o VPN.", "De server is niet bereikbaar. Controleer adres, wifi of VPN.", "Servern kan inte nås. Kontrollera adress, wifi eller VPN."],
-"err_no_server": ["Unter dieser Adresse antwortet kein One Copilot.", "There is no One Copilot at this address.", "Aucun One Copilot ne répond à cette adresse.", "A questo indirizzo non risponde alcun One Copilot.", "Op dit adres antwoordt geen One Copilot.", "Ingen One Copilot svarar på den här adressen."],
+"err_no_server": ["Unter dieser Adresse antwortet kein One-Buddy.", "There is no One-Buddy at this address.", "Aucun One-Buddy ne répond à cette adresse.", "A questo indirizzo non risponde alcun One-Buddy.", "Op dit adres antwoordt geen One-Buddy.", "Ingen One-Buddy svarar på den här adressen."],
 "err_login": ["Deine Anmeldung ist abgelaufen oder gesperrt. Bitte neu anmelden.", "Your sign-in has expired or was blocked. Please sign in again.", "Ta connexion a expiré ou a été bloquée. Reconnecte-toi.", "L’accesso è scaduto o bloccato. Accedi di nuovo.", "Je aanmelding is verlopen of geblokkeerd. Log opnieuw in.", "Din inloggning har gått ut eller spärrats. Logga in igen."],
 "err_old": ["Der Server ist zu alt. Die App braucht dort Version 1.6.0 oder neuer: im Browser unter Menü → Update.", "The server is too old. The app needs version 1.6.0 or newer there: in the browser under Menu → Update.", "Le serveur est trop ancien. L’app a besoin de la version 1.6.0 ou plus récente : dans le navigateur, Menu → Update.", "Il server è troppo vecchio. L’app richiede la versione 1.6.0 o successiva: nel browser, Menu → Update.", "De server is te oud. De app heeft daar versie 1.6.0 of nieuwer nodig: in de browser via Menu → Update.", "Servern är för gammal. Appen behöver version 1.6.0 eller nyare där: i webbläsaren under Meny → Update."],
 "err_address": ["Diese Adresse ist ungültig.", "This address is not valid.", "Cette adresse n’est pas valide.", "Questo indirizzo non è valido.", "Dit adres is ongeldig.", "Adressen är ogiltig."],

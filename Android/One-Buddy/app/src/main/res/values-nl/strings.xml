@@ -11,7 +11,7 @@
     <string name="all_repeats">Wijzigingen gelden voor alle herhalingen.</string>
     <string name="also_dates">Ook tonen bij Afspraken</string>
     <string name="and_more">en nog %1$s</string>
-    <string name="app_name">One Copilot</string>
+    <string name="app_name">One-Buddy</string>
     <string name="archive">Archief</string>
     <string name="archive_empty">Het archief is leeg.</string>
     <string name="archive_text">Verwijderde items blijven eerst hier. De server verwijdert ze definitief na de daar ingestelde termijn.</string>
@@ -91,7 +91,7 @@
     <string name="err_login">Je aanmelding is verlopen of geblokkeerd. Log opnieuw in.</string>
     <string name="err_net">De server is niet bereikbaar. Controleer adres, wifi of VPN.</string>
     <string name="err_new_password">Log eerst in met de browser en kies daar je eigen wachtwoord.</string>
-    <string name="err_no_server">Op dit adres antwoordt geen One Copilot.</string>
+    <string name="err_no_server">Op dit adres antwoordt geen One-Buddy.</string>
     <string name="err_not_archived">Dit item staat niet meer in het archief.</string>
     <string name="err_note">Dit item bestaat niet meer.</string>
     <string name="err_old">De server is te oud. De app heeft daar versie 1.6.0 of nieuwer nodig: in de browser via Menu → Update.</string>

@@ -11,7 +11,7 @@
     <string name="all_repeats">Le modifiche valgono per tutte le ripetizioni.</string>
     <string name="also_dates">Mostra anche in Appuntamenti</string>
     <string name="and_more">e altri %1$s</string>
-    <string name="app_name">One Copilot</string>
+    <string name="app_name">One-Buddy</string>
     <string name="archive">Archivio</string>
     <string name="archive_empty">L’archivio è vuoto.</string>
     <string name="archive_text">Gli elementi eliminati restano prima qui. Il server li rimuove definitivamente dopo il periodo impostato.</string>
@@ -91,7 +91,7 @@
     <string name="err_login">L’accesso è scaduto o bloccato. Accedi di nuovo.</string>
     <string name="err_net">Il server non è raggiungibile. Controlla indirizzo, Wi-Fi o VPN.</string>
     <string name="err_new_password">Accedi prima nel browser e scegli lì la tua password.</string>
-    <string name="err_no_server">A questo indirizzo non risponde alcun One Copilot.</string>
+    <string name="err_no_server">A questo indirizzo non risponde alcun One-Buddy.</string>
     <string name="err_not_archived">Questa voce non è più nell’archivio.</string>
     <string name="err_note">Questa voce non esiste più.</string>
     <string name="err_old">Il server è troppo vecchio. L’app richiede la versione 1.6.0 o successiva: nel browser, Menu → Update.</string>

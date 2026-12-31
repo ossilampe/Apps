@@ -16,8 +16,8 @@ android {
         applicationId = "de.ossilampe.notizcopilot"
         minSdk = 26
         targetSdk = 36
-        versionCode = 7
-        versionName = "0.4.3"
+        versionCode = 8
+        versionName = "0.4.4"
         buildConfigField("String", "CONTACT_EMAIL", "\"copilot.ossilampe@gmail.com\"")
         // Bezahl-Link für „Entwickler unterstützen“; ändert er sich, muss auch drawable/qr_paypal.xml neu erzeugt werden.
         // Google Play erlaubt das nur ohne Gegenleistung: keine Funktionen, Abzeichen o. Ä. dafür freischalten.

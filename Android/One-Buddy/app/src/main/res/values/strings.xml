@@ -11,7 +11,7 @@
     <string name="all_repeats">Changes apply to all repeats.</string>
     <string name="also_dates">Also show under Appointments</string>
     <string name="and_more">and %1$s more</string>
-    <string name="app_name">One Copilot</string>
+    <string name="app_name">One-Buddy</string>
     <string name="archive">Archive</string>
     <string name="archive_empty">The archive is empty.</string>
     <string name="archive_text">Deleted entries stay here first. The server removes them for good after the period set there.</string>
@@ -91,7 +91,7 @@
     <string name="err_login">Your sign-in has expired or was blocked. Please sign in again.</string>
     <string name="err_net">The server cannot be reached. Check the address, Wi-Fi or VPN.</string>
     <string name="err_new_password">Please sign in with the browser first and choose your own password there.</string>
-    <string name="err_no_server">There is no One Copilot at this address.</string>
+    <string name="err_no_server">There is no One-Buddy at this address.</string>
     <string name="err_not_archived">This entry is no longer in the archive.</string>
     <string name="err_note">This entry no longer exists.</string>
     <string name="err_old">The server is too old. The app needs version 1.6.0 or newer there: in the browser under Menu → Update.</string>

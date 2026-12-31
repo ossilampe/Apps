@@ -168,7 +168,7 @@ fun DeveloperPage(back: () -> Unit) = Page(R.string.developer, back) {
             try { context.startActivity(Intent(Intent.ACTION_SENDTO, "mailto:${BuildConfig.CONTACT_EMAIL}".toUri())) } catch (_: ActivityNotFoundException) { }
         }
     }
-    Part(stringResource(R.string.licenses)) { Text("One Copilot"); Small("GNU AGPL 3.0 – github.com/ossilampe/Apps"); Text("AndroidX, Jetpack Compose, Kotlin, OkHttp"); Small("Apache License 2.0 – apache.org/licenses/LICENSE-2.0") }
+    Part(stringResource(R.string.licenses)) { Text("One-Buddy"); Small("GNU AGPL 3.0 – github.com/ossilampe/Apps"); Text("AndroidX, Jetpack Compose, Kotlin, OkHttp"); Small("Apache License 2.0 – apache.org/licenses/LICENSE-2.0") }
 }
 
 @Composable

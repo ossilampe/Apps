@@ -11,7 +11,7 @@
     <string name="all_repeats">Änderungen gelten für alle Wiederholungen.</string>
     <string name="also_dates">Auch unter Termine zeigen</string>
     <string name="and_more">und %1$s weitere</string>
-    <string name="app_name">One Copilot</string>
+    <string name="app_name">One-Buddy</string>
     <string name="archive">Archiv</string>
     <string name="archive_empty">Das Archiv ist leer.</string>
     <string name="archive_text">Gelöschtes liegt zuerst hier. Der Server entfernt es nach der dort eingestellten Frist endgültig.</string>
@@ -91,7 +91,7 @@
     <string name="err_login">Deine Anmeldung ist abgelaufen oder gesperrt. Bitte neu anmelden.</string>
     <string name="err_net">Der Server ist nicht erreichbar. Prüfe Adresse, WLAN oder VPN.</string>
     <string name="err_new_password">Bitte melde dich zuerst im Browser an und vergib dort ein eigenes Passwort.</string>
-    <string name="err_no_server">Unter dieser Adresse antwortet kein One Copilot.</string>
+    <string name="err_no_server">Unter dieser Adresse antwortet kein One-Buddy.</string>
     <string name="err_not_archived">Die Notiz liegt nicht mehr im Archiv.</string>
     <string name="err_note">Die Notiz gibt es nicht mehr.</string>
     <string name="err_old">Der Server ist zu alt. Die App braucht dort Version 1.6.0 oder neuer: im Browser unter Menü → Update.</string>
