@@ -1,0 +1,34 @@
+APP-NAME (max. 30)
+PartMate for Part-DB
+
+KURZBESCHREIBUNG (max. 80)
+Sök och skanna komponenter i din egen Part-DB och ändra lagret.
+
+VOLLSTÄNDIGE BESCHREIBUNG (max. 4000)
+Hitta dina elektronikkomponenter direkt i telefonen. Appen ansluter till din egen Part-DB och visar allt så att det är lätt att använda med en hand.
+
+SÖK OCH BLÄDDRA
+• Sök på namn, nummer, beskrivning och tagg
+• Kategorier, lagerplatser, tillverkare och kapslar
+• Översikt över komponenter som snart är slut
+
+SKANNA
+• QR-koder och streckkoder på dina Part-DB-etiketter för komponenter, lagerpartier och lagerplatser
+• Många distributörsetiketter, om tillverkarens nummer finns i Part-DB
+
+ALLT PÅ EN GÅNG
+• Bild, lager, lagerplats, tekniska värden och anteckningar
+• Öppna datablad direkt eller sök dem på webben
+
+ÄNDRA LAGER
+• Ta ut och lägg in med några få tryck
+• Varje ändring syns i Part-DB:s historik
+
+DINA DATA
+• Ingen reklam, ingen spårning, ingen egen server
+• Token lagras krypterad i telefonen
+
+KRAV
+Du behöver en egen Part-DB med API och en API-token. Hjälpen i appen förklarar hur du gör. Med demon kan du prova allt först. Nya komponenter skapar du fortfarande i Part-DB.
+
+Detta är en inofficiell app. Den är inte gjord av och har ingen koppling till Part-DB-projektet.
