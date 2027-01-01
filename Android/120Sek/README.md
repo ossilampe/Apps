@@ -1,14 +1,14 @@
-<img src="symbol-512.png" width="96" alt="Buddy for Kieser">
+<img src="symbol-512.png" width="96" alt="120Sek">
 
-# Buddy for Kieser
+# 120Sek
 
 Entwickelt von [ossilampe](https://github.com/ossilampe). · [English](README.en.md)
 
-Bis Ende 2026 hieß die App „Copilot for Kieser“. Ältere Versionen tragen noch diesen Namen.
+Die App hieß früher „Copilot for Kieser“ und kurz „Buddy for Kieser“. Ältere Versionen tragen noch den ersten Namen.
 
 Dein Trainingsbegleiter fürs Krafttraining an Kieser-Geräten, auf dem **Android-Handy** und auf der **Samsung-Uhr**. Die App führt dich von Gerät zu Gerät, zählt die Zeit, sagt sie an und hält fest, was du geschafft hast. Kostenlos und ohne Werbung.
 
-> **Bald werden Tester gesucht.** Danach soll die App im Google Play Store erscheinen und eventuell auch im Galaxy Store von Samsung. Wer mitmachen möchte, schreibt an [copilot.ossilampe@gmail.com](mailto:copilot.ossilampe@gmail.com?subject=Buddy%20for%20Kieser%20testen).
+> **Bald werden Tester gesucht.** Danach soll die App im Google Play Store erscheinen und eventuell auch im Galaxy Store von Samsung. Wer mitmachen möchte, schreibt an [copilot.ossilampe@gmail.com](mailto:copilot.ossilampe@gmail.com?subject=120Sek%20testen).
 
 | Am Handy | An der Uhr |
 |:---:|:---:|

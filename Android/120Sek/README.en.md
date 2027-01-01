@@ -1,14 +1,14 @@
-<img src="symbol-512.png" width="96" alt="Buddy for Kieser">
+<img src="symbol-512.png" width="96" alt="120Sek">
 
-# Buddy for Kieser
+# 120Sek
 
 Developed by [ossilampe](https://github.com/ossilampe). · [Deutsch](README.md)
 
-Until the end of 2026 the app was called “Copilot for Kieser”. Older versions still carry that name.
+The app used to be called “Copilot for Kieser” and, briefly, “Buddy for Kieser”. Older versions still carry the first name.
 
 A companion for strength training on Kieser machines, for your **Android phone** and your **Samsung watch**. It guides you from machine to machine, keeps the time, announces it and records what you did. Free and without ads.
 
-> **Testers wanted soon.** After that the app is planned for the Google Play Store and possibly Samsung’s Galaxy Store. If you want to take part, write to [copilot.ossilampe@gmail.com](mailto:copilot.ossilampe@gmail.com?subject=Testing%20Buddy%20for%20Kieser).
+> **Testers wanted soon.** After that the app is planned for the Google Play Store and possibly Samsung’s Galaxy Store. If you want to take part, write to [copilot.ossilampe@gmail.com](mailto:copilot.ossilampe@gmail.com?subject=Testing%20120Sek).
 
 | On the phone | On the watch |
 |:---:|:---:|
