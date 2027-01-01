@@ -1,19 +1,21 @@
-<p align="center"><img src="symbol.svg" width="96" alt="Logo der STL-Copilot App"></p>
+<p align="center"><img src="symbol.svg" width="96" alt="Logo der STL-Lotse App"></p>
 
-# STL-Copilot App
+# STL-Lotse App
 
 Entwickelt von [ossilampe](https://github.com/ossilampe).
 
-Die Android-App zu **[STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot)**: deine 3D-Druck-Sammlung vom eigenen Server auf dem Handy.
+Die Android-App zu **[STL-Lotse](https://github.com/ossilampe/Docker/tree/main/STL-Copilot)**: deine 3D-Druck-Sammlung vom eigenen Server auf dem Handy.
 
 > [!NOTE]
-> **In Planung.** Hier gibt es noch keine App zum Installieren. Bis dahin läuft STL-Copilot auch im Browser des Handys.
+> **In Planung.** Hier gibt es noch keine App zum Installieren. Bis dahin läuft STL-Lotse auch im Browser des Handys.
+>
+> **Neuer Name:** STL-Lotse hieß früher STL-Copilot. Die Ordner auf GitHub heißen noch wie vorher.
 
 | Projekte | Ordner | Modell |
 |:---:|:---:|:---:|
 | ![Projekte](bilder/handy-projekte.png) | ![Ordner](bilder/handy-ordner.png) | ![Modell](bilder/handy-viewer.png) |
 
-*So sieht STL-Copilot heute im Handy-Browser aus, mit Beispieldaten.*
+*So sieht STL-Lotse heute im Handy-Browser aus, mit Beispieldaten.*
 
 ## Was geplant ist
 
@@ -26,5 +28,5 @@ Die Android-App zu **[STL-Copilot](https://github.com/ossilampe/Docker/tree/main
 
 ## Was du dafür brauchst
 
-- einen eigenen Server mit [STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) ab Version 1.5.1
+- einen eigenen Server mit [STL-Lotse](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) ab Version 1.5.1
 - ein Handy im selben Netz oder mit VPN nach Hause

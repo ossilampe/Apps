@@ -12,7 +12,7 @@ Entwickelt von [ossilampe](https://github.com/ossilampe).
 | <a href="Android/VoltPilot"><img src="Android/VoltPilot/symbol-512.png" width="56" alt="VoltPilot"></a> | [VoltPilot](Android/VoltPilot) | Victron-Anlage auf dem Handy und in Android Auto: Solar, Akku, Netz und Verbrauch | Version 1.07.0, Tester gesucht |
 | <a href="Android/Buddy-for-Kieser"><img src="Android/Buddy-for-Kieser/symbol-512.png" width="56" alt="Buddy for Kieser"></a> | [Buddy for Kieser](Android/Buddy-for-Kieser) | Kieser-Training mit Handy und Samsung-Uhr: Zeit, Ansagen, Puls und Verlauf | Version 1.6.9, bald Tester gesucht |
 | <a href="Android/One-Buddy"><img src="Android/One-Buddy/symbol.svg" width="56" alt="One-Buddy"></a> | [One-Buddy](Android/One-Buddy) | Links, Listen, ToDo, Termine, Notizen und Kalender vom eigenen Server, auch offline, gehört zu [One-Buddy für Docker](https://github.com/ossilampe/Docker/tree/main/One-Buddy) | Version 0.4.4 |
-| <a href="Android/STL-Copilot-App"><img src="Android/STL-Copilot-App/symbol.svg" width="56" alt="STL-Copilot App"></a> | [STL-Copilot App](Android/STL-Copilot-App) | 3D-Druck-Sammlung vom eigenen Server auf dem Handy, gehört zu [STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) | In Planung |
+| <a href="Android/STL-Copilot-App"><img src="Android/STL-Copilot-App/symbol.svg" width="56" alt="STL-Lotse App"></a> | [STL-Lotse App](Android/STL-Copilot-App) | 3D-Druck-Sammlung vom eigenen Server auf dem Handy, gehört zu [STL-Lotse](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) | In Planung |
 
 ## Apple
 

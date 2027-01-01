@@ -6,4 +6,4 @@
 | [VoltPilot](VoltPilot) | Victron-Anlage auf dem Handy und in Android Auto: Solar, Akku, Netz und Verbrauch | Version 1.07.0, Tester gesucht |
 | [Buddy for Kieser](Buddy-for-Kieser) | Kieser-Training mit Handy und Samsung-Uhr: Zeit, Ansagen, Puls und Verlauf | Version 1.6.9, bald Tester gesucht |
 | [One-Buddy](One-Buddy) | Links, Listen, ToDo, Termine, Notizen und Kalender vom eigenen Server, auch offline, gehört zu [One-Buddy für Docker](https://github.com/ossilampe/Docker/tree/main/One-Buddy) | Version 0.4.4 |
-| [STL-Copilot App](STL-Copilot-App) | 3D-Druck-Sammlung vom eigenen Server auf dem Handy, gehört zu [STL-Copilot](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) | In Planung |
+| [STL-Lotse App](STL-Copilot-App) | 3D-Druck-Sammlung vom eigenen Server auf dem Handy, gehört zu [STL-Lotse](https://github.com/ossilampe/Docker/tree/main/STL-Copilot) | In Planung |
